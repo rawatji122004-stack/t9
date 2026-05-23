@@ -1,0 +1,7091 @@
+{
+  "dataset": "FREE_EMPLOYER_DATASET",
+  "tool": "Employer Tool 1 — Hiring Role Finder",
+  "batch": 2,
+  "batch_size": 100,
+  "schema_version": "employer_tool1_free_hiring_role_finder_v1",
+  "roles": [
+    {
+      "role_id": "EMP_FREE_T1_0101",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Automation Test Engineer",
+        "Lead Automation Test Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0102",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead DevOps Engineer",
+        "Lead DevOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0103",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Cloud Engineer",
+        "Lead Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0104",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead AWS Cloud Engineer",
+        "Lead AWS Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0105",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Azure Cloud Engineer",
+        "Lead Azure Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0106",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Site Reliability Engineer",
+        "Lead Site Reliability Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0107",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Application Support Engineer",
+        "Lead Application Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0108",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead IT Support Engineer",
+        "Lead IT Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0109",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Network Engineer",
+        "Lead Network Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0110",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Database Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0111",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead ERP Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0112",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Salesforce Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0113",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead ServiceNow Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0114",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Technical Writer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0115",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Implementation Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0116",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Solutions Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0117",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead AI Application Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0118",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead MLOps Engineer",
+        "Lead MLOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0119",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Data Engineer",
+        "Lead Data Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0120",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead System Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0121",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0122",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Business Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0123",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Power BI Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0124",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Tableau Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0125",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "MIS Executive",
+        "MIS Associate"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0126",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Reporting Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0127",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "SQL Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0128",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Product Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0129",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Growth Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0130",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Marketing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0131",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Operations Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0132",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Financial Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0133",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "HR Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0134",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Risk Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0135",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Pricing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0136",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Revenue Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0137",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Market Research Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0138",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Data Quality Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0139",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Data Scientist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0140",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Business Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0141",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0142",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Business Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0143",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Power BI Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0144",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Tableau Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0145",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior MIS Executive",
+        "Junior MIS Associate"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0146",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Reporting Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0147",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior SQL Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0148",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Product Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0149",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Growth Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0150",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Marketing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0151",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Operations Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0152",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Financial Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0153",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior HR Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0154",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Risk Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0155",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Pricing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0156",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Revenue Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0157",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Market Research Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0158",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Data Quality Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0159",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Data Scientist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0160",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Junior Business Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0161",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0162",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Business Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0163",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Power BI Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0164",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Tableau Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0165",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior MIS Executive",
+        "Senior MIS Associate"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0166",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Reporting Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0167",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior SQL Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0168",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Product Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0169",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Growth Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0170",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Marketing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0171",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Operations Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0172",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Financial Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0173",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior HR Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0174",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Risk Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0175",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Pricing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0176",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Revenue Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0177",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Market Research Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0178",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Data Quality Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0179",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Data Scientist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0180",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Senior Business Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0181",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0182",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Business Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0183",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Power BI Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0184",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Tableau Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0185",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead MIS Executive",
+        "Lead MIS Associate"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0186",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Reporting Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0187",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead SQL Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0188",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Product Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0189",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Growth Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0190",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Marketing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0191",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Operations Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0192",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Financial Data Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0193",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead HR Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0194",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Risk Analytics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0195",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Pricing Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0196",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Revenue Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0197",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Market Research Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0198",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Data Quality Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0199",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Data Scientist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0200",
+      "industry": "Data, Analytics and Business Intelligence",
+      "department": "Analytics / BI / Data",
+      "function": "Data Reporting, Analytics and Decision Support",
+      "work_type": "Analytical role",
+      "job_family": "Data and Analytics Hiring",
+      "common_titles": [
+        "Lead Business Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Statistics/Maths",
+        "BA Economics",
+        "MBA Analytics"
+      ],
+      "stream_degree": [
+        "Data Analytics",
+        "Statistics",
+        "Mathematics",
+        "Economics",
+        "Computer Science"
+      ],
+      "subject_area": [
+        "SQL",
+        "Business Analytics",
+        "Statistics",
+        "Dashboarding"
+      ],
+      "specialization": [
+        "Reporting",
+        "BI dashboards",
+        "Data cleaning",
+        "Product analytics",
+        "Decision analytics"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "NCR",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Chennai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Analytics / BI / Data, Data Reporting, Analytics and Decision Support, and Reporting, BI dashboards, Data cleaning. Do not show it for unrelated departments or stream filters."
+    }
+  ],
+  "validation": {
+    "valid_json": true,
+    "role_count": 100,
+    "required_fields_complete": true,
+    "filter_mapping_included": true,
+    "placeholder_values_used": false
+  }
+}

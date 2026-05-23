@@ -1,0 +1,5507 @@
+{
+  "dataset": "FREE_EMPLOYER_DATASET",
+  "tool": "Employer Tool 4",
+  "batch": 5,
+  "roles": [
+    {
+      "role_id": "EMP_FREE_T1_0401",
+      "source_tool1_role_title": "Junior Growth Marketer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Growth Marketer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0401",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0402",
+      "source_tool1_role_title": "Junior Email Marketing Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Email Marketing Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0402",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0403",
+      "source_tool1_role_title": "Junior Brand Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Brand Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0403",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0404",
+      "source_tool1_role_title": "Junior Product Marketing Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Product Marketing Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0404",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0405",
+      "source_tool1_role_title": "Junior Public Relations Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Public Relations Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0405",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0406",
+      "source_tool1_role_title": "Junior Partnerships Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Partnerships Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0406",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0407",
+      "source_tool1_role_title": "Junior E-commerce Marketing Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior E-commerce Marketing Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0407",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0408",
+      "source_tool1_role_title": "Junior Marketplace Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Marketplace Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0408",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0409",
+      "source_tool1_role_title": "Junior Campaign Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Campaign Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0409",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0410",
+      "source_tool1_role_title": "Junior Brand Strategist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Brand Strategist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0410",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0411",
+      "source_tool1_role_title": "Senior Sales Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Sales Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0411",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0412",
+      "source_tool1_role_title": "Senior Business Development Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Business Development Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0412",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0413",
+      "source_tool1_role_title": "Senior Sales Development Representative",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Sales Development Representative",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0413",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0414",
+      "source_tool1_role_title": "Senior Inside Sales Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Inside Sales Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0414",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0415",
+      "source_tool1_role_title": "Senior Field Sales Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Field Sales Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0415",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0416",
+      "source_tool1_role_title": "Senior Area Sales Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Area Sales Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0416",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0417",
+      "source_tool1_role_title": "Senior Key Account Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Key Account Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0417",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0418",
+      "source_tool1_role_title": "Senior Account Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Account Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0418",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0419",
+      "source_tool1_role_title": "Senior Enterprise Sales Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Enterprise Sales Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0419",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0420",
+      "source_tool1_role_title": "Senior Channel Sales Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Channel Sales Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0420",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0421",
+      "source_tool1_role_title": "Senior Retail Sales Associate",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Retail Sales Associate",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0421",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0422",
+      "source_tool1_role_title": "Senior SaaS Sales Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior SaaS Sales Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0422",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0423",
+      "source_tool1_role_title": "Senior Customer Success Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Customer Success Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0423",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0424",
+      "source_tool1_role_title": "Senior Customer Support Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Customer Support Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0424",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0425",
+      "source_tool1_role_title": "Senior Digital Marketing Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Digital Marketing Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0425",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0426",
+      "source_tool1_role_title": "Senior SEO Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior SEO Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0426",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0427",
+      "source_tool1_role_title": "Senior Content Marketing Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Content Marketing Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0427",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0428",
+      "source_tool1_role_title": "Senior Copywriter",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Copywriter",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0428",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0429",
+      "source_tool1_role_title": "Senior Social Media Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Social Media Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0429",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0430",
+      "source_tool1_role_title": "Senior Performance Marketing Analyst",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Performance Marketing Analyst",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0430",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0431",
+      "source_tool1_role_title": "Senior Growth Marketer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Growth Marketer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0431",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0432",
+      "source_tool1_role_title": "Senior Email Marketing Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Email Marketing Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0432",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0433",
+      "source_tool1_role_title": "Senior Brand Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Brand Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0433",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0434",
+      "source_tool1_role_title": "Senior Product Marketing Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Product Marketing Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0434",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0435",
+      "source_tool1_role_title": "Senior Public Relations Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Public Relations Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0435",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0436",
+      "source_tool1_role_title": "Senior Partnerships Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Partnerships Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0436",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0437",
+      "source_tool1_role_title": "Senior E-commerce Marketing Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior E-commerce Marketing Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0437",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0438",
+      "source_tool1_role_title": "Senior Marketplace Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Marketplace Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0438",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0439",
+      "source_tool1_role_title": "Senior Campaign Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Campaign Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0439",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0440",
+      "source_tool1_role_title": "Senior Brand Strategist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Brand Strategist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0440",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0441",
+      "source_tool1_role_title": "HR Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for HR Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0441",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0442",
+      "source_tool1_role_title": "HR Generalist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for HR Generalist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0442",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0443",
+      "source_tool1_role_title": "Talent Acquisition Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Talent Acquisition Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0443",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0444",
+      "source_tool1_role_title": "IT Recruiter",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for IT Recruiter",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0444",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0445",
+      "source_tool1_role_title": "Recruitment Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Recruitment Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0445",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0446",
+      "source_tool1_role_title": "HR Operations Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for HR Operations Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0446",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0447",
+      "source_tool1_role_title": "Payroll Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Payroll Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0447",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0448",
+      "source_tool1_role_title": "HRIS Analyst",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for HRIS Analyst",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0448",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0449",
+      "source_tool1_role_title": "Learning and Development Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Learning and Development Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0449",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0450",
+      "source_tool1_role_title": "Admin Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Admin Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0450",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0451",
+      "source_tool1_role_title": "Office Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Office Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0451",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0452",
+      "source_tool1_role_title": "Executive Assistant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Executive Assistant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0452",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0453",
+      "source_tool1_role_title": "Procurement Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Procurement Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0453",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0454",
+      "source_tool1_role_title": "Strategic Sourcing Analyst",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Strategic Sourcing Analyst",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0454",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0455",
+      "source_tool1_role_title": "Buyer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Buyer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0455",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0456",
+      "source_tool1_role_title": "Supply Chain Planner",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Supply Chain Planner",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0456",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0457",
+      "source_tool1_role_title": "Demand Planner",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Demand Planner",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0457",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0458",
+      "source_tool1_role_title": "Inventory Planner",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Inventory Planner",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0458",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0459",
+      "source_tool1_role_title": "Warehouse Supervisor",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Warehouse Supervisor",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0459",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0460",
+      "source_tool1_role_title": "Warehouse Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Warehouse Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0460",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0461",
+      "source_tool1_role_title": "Logistics Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Logistics Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0461",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0462",
+      "source_tool1_role_title": "Transport Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Transport Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0462",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0463",
+      "source_tool1_role_title": "Import Export Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Import Export Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0463",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0464",
+      "source_tool1_role_title": "Shipping Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Shipping Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0464",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0465",
+      "source_tool1_role_title": "E-commerce Operations Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for E-commerce Operations Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0465",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0466",
+      "source_tool1_role_title": "Order Management Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Order Management Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0466",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0467",
+      "source_tool1_role_title": "Operations Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Operations Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0467",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0468",
+      "source_tool1_role_title": "Business Operations Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Business Operations Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0468",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0469",
+      "source_tool1_role_title": "Process Improvement Analyst",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Process Improvement Analyst",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0469",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0470",
+      "source_tool1_role_title": "Project Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Project Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0470",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0471",
+      "source_tool1_role_title": "Project Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Project Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0471",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0472",
+      "source_tool1_role_title": "Program Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Program Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0472",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0473",
+      "source_tool1_role_title": "Scrum Master",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Scrum Master",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0473",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0474",
+      "source_tool1_role_title": "Service Delivery Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Service Delivery Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0474",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0475",
+      "source_tool1_role_title": "Store Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Store Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0475",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0476",
+      "source_tool1_role_title": "Junior HR Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior HR Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0476",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0477",
+      "source_tool1_role_title": "Junior HR Generalist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior HR Generalist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0477",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0478",
+      "source_tool1_role_title": "Junior Talent Acquisition Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Talent Acquisition Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0478",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0479",
+      "source_tool1_role_title": "Junior IT Recruiter",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior IT Recruiter",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0479",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0480",
+      "source_tool1_role_title": "Junior Recruitment Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Recruitment Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0480",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0481",
+      "source_tool1_role_title": "Junior HR Operations Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior HR Operations Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0481",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0482",
+      "source_tool1_role_title": "Junior Payroll Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Payroll Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0482",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0483",
+      "source_tool1_role_title": "Junior HRIS Analyst",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior HRIS Analyst",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0483",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0484",
+      "source_tool1_role_title": "Junior Learning and Development Specialist",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Learning and Development Specialist",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0484",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0485",
+      "source_tool1_role_title": "Junior Admin Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Admin Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0485",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0486",
+      "source_tool1_role_title": "Junior Office Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Office Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0486",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0487",
+      "source_tool1_role_title": "Junior Executive Assistant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Executive Assistant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0487",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0488",
+      "source_tool1_role_title": "Junior Procurement Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Procurement Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0488",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0489",
+      "source_tool1_role_title": "Junior Strategic Sourcing Analyst",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Strategic Sourcing Analyst",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0489",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0490",
+      "source_tool1_role_title": "Junior Buyer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Buyer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0490",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0491",
+      "source_tool1_role_title": "Junior Supply Chain Planner",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Supply Chain Planner",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0491",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0492",
+      "source_tool1_role_title": "Junior Demand Planner",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Demand Planner",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0492",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0493",
+      "source_tool1_role_title": "Junior Inventory Planner",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Inventory Planner",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0493",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0494",
+      "source_tool1_role_title": "Junior Warehouse Supervisor",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Warehouse Supervisor",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0494",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0495",
+      "source_tool1_role_title": "Junior Warehouse Manager",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Warehouse Manager",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0495",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0496",
+      "source_tool1_role_title": "Junior Logistics Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Logistics Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0496",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0497",
+      "source_tool1_role_title": "Junior Transport Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Transport Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0497",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0498",
+      "source_tool1_role_title": "Junior Import Export Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Import Export Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0498",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0499",
+      "source_tool1_role_title": "Junior Shipping Coordinator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Shipping Coordinator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0499",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0500",
+      "source_tool1_role_title": "Junior E-commerce Operations Executive",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior E-commerce Operations Executive",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0500",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    }
+  ]
+}

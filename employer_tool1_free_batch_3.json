@@ -1,0 +1,7060 @@
+{
+  "dataset": "FREE_EMPLOYER_DATASET",
+  "tool": "Employer Tool 1 — Hiring Role Finder",
+  "batch": 3,
+  "batch_size": 100,
+  "schema_version": "employer_tool1_free_hiring_role_finder_v1",
+  "roles": [
+    {
+      "role_id": "EMP_FREE_T1_0201",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Cybersecurity Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0202",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "SOC Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0203",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Threat Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0204",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Incident Responder"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0205",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Vulnerability Assessment Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0206",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Penetration Tester"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0207",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Application Security Engineer",
+        "Application Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0208",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Cloud Security Engineer",
+        "Cloud Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0209",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Network Security Engineer",
+        "Network Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0210",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "IAM Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0211",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Security Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0212",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "GRC Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0213",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Information Security Officer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0214",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "IT Risk Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0215",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Third Party Risk Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0216",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "SIEM Engineer",
+        "SIEM Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0217",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Digital Forensics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0218",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Privacy Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0219",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Security Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0220",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "DevSecOps Engineer",
+        "DevSecOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0221",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Cybersecurity Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0222",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior SOC Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0223",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Threat Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0224",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Incident Responder"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0225",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Vulnerability Assessment Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0226",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Penetration Tester"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0227",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Application Security Engineer",
+        "Junior Application Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0228",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Cloud Security Engineer",
+        "Junior Cloud Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0229",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Network Security Engineer",
+        "Junior Network Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0230",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior IAM Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0231",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Security Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0232",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior GRC Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0233",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Information Security Officer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0234",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior IT Risk Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0235",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Third Party Risk Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0236",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior SIEM Engineer",
+        "Junior SIEM Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0237",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Digital Forensics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0238",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Privacy Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0239",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior Security Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0240",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Junior DevSecOps Engineer",
+        "Junior DevSecOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0241",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Cybersecurity Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0242",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior SOC Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0243",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Threat Intelligence Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0244",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Incident Responder"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0245",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Vulnerability Assessment Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0246",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Penetration Tester"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0247",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Application Security Engineer",
+        "Senior Application Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0248",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Cloud Security Engineer",
+        "Senior Cloud Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0249",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Network Security Engineer",
+        "Senior Network Security Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0250",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior IAM Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0251",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Security Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0252",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior GRC Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0253",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Information Security Officer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0254",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior IT Risk Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0255",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Third Party Risk Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0256",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior SIEM Engineer",
+        "Senior SIEM Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0257",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Digital Forensics Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0258",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Privacy Analyst"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0259",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior Security Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0260",
+      "industry": "Cybersecurity and Technology Risk",
+      "department": "Information Security / Risk",
+      "function": "Security Operations, Risk, Compliance and Incident Response",
+      "work_type": "Security/risk role",
+      "job_family": "Cybersecurity Hiring",
+      "common_titles": [
+        "Senior DevSecOps Engineer",
+        "Senior DevSecOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "Cybersecurity certification route",
+        "Networking certification route"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Cybersecurity",
+        "Networking"
+      ],
+      "subject_area": [
+        "Security Monitoring",
+        "Networking",
+        "Risk Controls",
+        "Compliance"
+      ],
+      "specialization": [
+        "SOC",
+        "GRC",
+        "Cloud security",
+        "IAM",
+        "Incident response"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Mumbai",
+        "Chennai",
+        "GCC/shared services"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Information Security / Risk, Security Operations, Risk, Compliance and Incident Response, and SOC, GRC, Cloud security. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0261",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Accountant"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0262",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Accountant"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0263",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Accounts Payable Executive",
+        "Accounts Payable Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0264",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Accounts Receivable Executive",
+        "Accounts Receivable Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0265",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Tax Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0266",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "GST Executive",
+        "GST Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0267",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Finance Executive",
+        "Finance Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0268",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Financial Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0269",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "FP&A Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0270",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Budget Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0271",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Internal Auditor"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0272",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Treasury Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0273",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Investment Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0274",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Credit Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0275",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Loan Officer"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0276",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Retail Banking Officer"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0277",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Corporate Banking Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0278",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "KYC Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0279",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "AML Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0280",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Banking Operations Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0281",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Reconciliation Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0282",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Payment Operations Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0283",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Fintech Operations Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0284",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Fraud Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0285",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Insurance Underwriter"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0286",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Claims Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0287",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Risk Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0288",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Fund Accountant"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0289",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Collections Executive",
+        "Collections Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0290",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Billing Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0291",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Accounts Payable Executive",
+        "Junior Accounts Payable Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0292",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Accounts Receivable Executive",
+        "Junior Accounts Receivable Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0293",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Tax Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0294",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior GST Executive",
+        "Junior GST Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0295",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Finance Executive",
+        "Junior Finance Associate"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0296",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Financial Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0297",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior FP&A Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0298",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Budget Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0299",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Internal Auditor"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0300",
+      "industry": "Finance, Banking, Accounting and Insurance",
+      "department": "Finance / Banking / Risk",
+      "function": "Accounting, Banking Operations, Risk, Audit and Financial Reporting",
+      "work_type": "Finance/compliance role",
+      "job_family": "Finance and Banking Hiring",
+      "common_titles": [
+        "Junior Treasury Analyst"
+      ],
+      "education": [
+        "B.Com/M.Com",
+        "BBA Finance",
+        "MBA Finance",
+        "CA/CMA/CFA route",
+        "Economics graduate"
+      ],
+      "stream_degree": [
+        "Commerce",
+        "Finance",
+        "Accounting",
+        "Economics",
+        "Banking"
+      ],
+      "subject_area": [
+        "Accounting",
+        "Finance",
+        "Taxation",
+        "Risk",
+        "Banking Operations"
+      ],
+      "specialization": [
+        "Accounting",
+        "Financial reporting",
+        "Audit",
+        "Risk controls",
+        "Banking operations"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Mumbai",
+        "NCR",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "GIFT City"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Finance / Banking / Risk, Accounting, Banking Operations, Risk, Audit and Financial Reporting, and Accounting, Financial reporting, Audit. Do not show it for unrelated departments or stream filters."
+    }
+  ],
+  "validation": {
+    "valid_json": true,
+    "role_count": 100,
+    "required_fields_complete": true,
+    "filter_mapping_included": true,
+    "placeholder_values_used": false
+  }
+}

@@ -1,0 +1,5507 @@
+{
+  "dataset": "FREE_EMPLOYER_DATASET",
+  "tool": "Employer Tool 4",
+  "batch": 1,
+  "roles": [
+    {
+      "role_id": "EMP_FREE_T1_0001",
+      "source_tool1_role_title": "Software Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Software Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0001",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0002",
+      "source_tool1_role_title": "Frontend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Frontend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0002",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0003",
+      "source_tool1_role_title": "Backend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Backend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0003",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0004",
+      "source_tool1_role_title": "Full Stack Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Full Stack Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0004",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0005",
+      "source_tool1_role_title": "Java Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Java Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0005",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0006",
+      "source_tool1_role_title": "Python Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Python Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0006",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0007",
+      "source_tool1_role_title": "React Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for React Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0007",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0008",
+      "source_tool1_role_title": "Node.js Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Node.js Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0008",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0009",
+      "source_tool1_role_title": "Mobile App Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Mobile App Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0009",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0010",
+      "source_tool1_role_title": "QA Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for QA Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0010",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0011",
+      "source_tool1_role_title": "Automation Test Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Automation Test Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0011",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0012",
+      "source_tool1_role_title": "DevOps Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for DevOps Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0012",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0013",
+      "source_tool1_role_title": "Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0013",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0014",
+      "source_tool1_role_title": "AWS Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for AWS Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0014",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0015",
+      "source_tool1_role_title": "Azure Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Azure Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0015",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0016",
+      "source_tool1_role_title": "Site Reliability Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Site Reliability Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0016",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0017",
+      "source_tool1_role_title": "Application Support Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Application Support Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0017",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0018",
+      "source_tool1_role_title": "IT Support Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for IT Support Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0018",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0019",
+      "source_tool1_role_title": "Network Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Network Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0019",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0020",
+      "source_tool1_role_title": "Database Administrator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Database Administrator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0020",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0021",
+      "source_tool1_role_title": "ERP Consultant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for ERP Consultant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0021",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0022",
+      "source_tool1_role_title": "Salesforce Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Salesforce Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0022",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0023",
+      "source_tool1_role_title": "ServiceNow Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for ServiceNow Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0023",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0024",
+      "source_tool1_role_title": "Technical Writer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Technical Writer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0024",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0025",
+      "source_tool1_role_title": "Implementation Consultant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Implementation Consultant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0025",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0026",
+      "source_tool1_role_title": "Solutions Architect",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Solutions Architect",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0026",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0027",
+      "source_tool1_role_title": "AI Application Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for AI Application Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0027",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0028",
+      "source_tool1_role_title": "MLOps Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for MLOps Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0028",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0029",
+      "source_tool1_role_title": "Data Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Data Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0029",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0030",
+      "source_tool1_role_title": "System Administrator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for System Administrator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0030",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0031",
+      "source_tool1_role_title": "Junior Software Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Software Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0031",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0032",
+      "source_tool1_role_title": "Junior Frontend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Frontend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0032",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0033",
+      "source_tool1_role_title": "Junior Backend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Backend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0033",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0034",
+      "source_tool1_role_title": "Junior Full Stack Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Full Stack Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0034",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0035",
+      "source_tool1_role_title": "Junior Java Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Java Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0035",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0036",
+      "source_tool1_role_title": "Junior Python Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Python Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0036",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0037",
+      "source_tool1_role_title": "Junior React Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior React Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0037",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0038",
+      "source_tool1_role_title": "Junior Node.js Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Node.js Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0038",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0039",
+      "source_tool1_role_title": "Junior Mobile App Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Mobile App Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0039",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0040",
+      "source_tool1_role_title": "Junior QA Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior QA Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0040",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0041",
+      "source_tool1_role_title": "Junior Automation Test Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Automation Test Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0041",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0042",
+      "source_tool1_role_title": "Junior DevOps Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior DevOps Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0042",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0043",
+      "source_tool1_role_title": "Junior Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0043",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0044",
+      "source_tool1_role_title": "Junior AWS Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior AWS Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0044",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0045",
+      "source_tool1_role_title": "Junior Azure Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Azure Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0045",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0046",
+      "source_tool1_role_title": "Junior Site Reliability Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Site Reliability Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0046",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0047",
+      "source_tool1_role_title": "Junior Application Support Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Application Support Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0047",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0048",
+      "source_tool1_role_title": "Junior IT Support Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior IT Support Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0048",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0049",
+      "source_tool1_role_title": "Junior Network Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Network Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0049",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0050",
+      "source_tool1_role_title": "Junior Database Administrator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Database Administrator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0050",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0051",
+      "source_tool1_role_title": "Junior ERP Consultant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior ERP Consultant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0051",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0052",
+      "source_tool1_role_title": "Junior Salesforce Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Salesforce Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0052",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0053",
+      "source_tool1_role_title": "Junior ServiceNow Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior ServiceNow Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0053",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0054",
+      "source_tool1_role_title": "Junior Technical Writer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Technical Writer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0054",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0055",
+      "source_tool1_role_title": "Junior Implementation Consultant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Implementation Consultant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0055",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0056",
+      "source_tool1_role_title": "Junior Solutions Architect",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Solutions Architect",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0056",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0057",
+      "source_tool1_role_title": "Junior AI Application Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior AI Application Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0057",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0058",
+      "source_tool1_role_title": "Junior MLOps Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior MLOps Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0058",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0059",
+      "source_tool1_role_title": "Junior Data Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior Data Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0059",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0060",
+      "source_tool1_role_title": "Junior System Administrator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Junior System Administrator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0060",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0061",
+      "source_tool1_role_title": "Senior Software Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Software Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0061",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0062",
+      "source_tool1_role_title": "Senior Frontend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Frontend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0062",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0063",
+      "source_tool1_role_title": "Senior Backend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Backend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0063",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0064",
+      "source_tool1_role_title": "Senior Full Stack Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Full Stack Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0064",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0065",
+      "source_tool1_role_title": "Senior Java Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Java Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0065",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0066",
+      "source_tool1_role_title": "Senior Python Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Python Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0066",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0067",
+      "source_tool1_role_title": "Senior React Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior React Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0067",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0068",
+      "source_tool1_role_title": "Senior Node.js Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Node.js Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0068",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0069",
+      "source_tool1_role_title": "Senior Mobile App Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Mobile App Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0069",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0070",
+      "source_tool1_role_title": "Senior QA Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior QA Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0070",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0071",
+      "source_tool1_role_title": "Senior Automation Test Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Automation Test Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0071",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0072",
+      "source_tool1_role_title": "Senior DevOps Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior DevOps Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0072",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0073",
+      "source_tool1_role_title": "Senior Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0073",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0074",
+      "source_tool1_role_title": "Senior AWS Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior AWS Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0074",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0075",
+      "source_tool1_role_title": "Senior Azure Cloud Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Azure Cloud Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0075",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0076",
+      "source_tool1_role_title": "Senior Site Reliability Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Site Reliability Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0076",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0077",
+      "source_tool1_role_title": "Senior Application Support Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Application Support Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0077",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0078",
+      "source_tool1_role_title": "Senior IT Support Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior IT Support Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0078",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0079",
+      "source_tool1_role_title": "Senior Network Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Network Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0079",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0080",
+      "source_tool1_role_title": "Senior Database Administrator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Database Administrator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0080",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0081",
+      "source_tool1_role_title": "Senior ERP Consultant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior ERP Consultant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0081",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0082",
+      "source_tool1_role_title": "Senior Salesforce Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Salesforce Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0082",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0083",
+      "source_tool1_role_title": "Senior ServiceNow Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior ServiceNow Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0083",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0084",
+      "source_tool1_role_title": "Senior Technical Writer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Technical Writer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0084",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0085",
+      "source_tool1_role_title": "Senior Implementation Consultant",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Implementation Consultant",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0085",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0086",
+      "source_tool1_role_title": "Senior Solutions Architect",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Solutions Architect",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0086",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0087",
+      "source_tool1_role_title": "Senior AI Application Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior AI Application Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0087",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0088",
+      "source_tool1_role_title": "Senior MLOps Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior MLOps Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0088",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0089",
+      "source_tool1_role_title": "Senior Data Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior Data Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0089",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0090",
+      "source_tool1_role_title": "Senior System Administrator",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Senior System Administrator",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0090",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0091",
+      "source_tool1_role_title": "Lead Software Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Software Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0091",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0092",
+      "source_tool1_role_title": "Lead Frontend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Frontend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0092",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0093",
+      "source_tool1_role_title": "Lead Backend Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Backend Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0093",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0094",
+      "source_tool1_role_title": "Lead Full Stack Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Full Stack Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0094",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0095",
+      "source_tool1_role_title": "Lead Java Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Java Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0095",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0096",
+      "source_tool1_role_title": "Lead Python Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Python Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0096",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0097",
+      "source_tool1_role_title": "Lead React Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead React Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0097",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0098",
+      "source_tool1_role_title": "Lead Node.js Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Node.js Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0098",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0099",
+      "source_tool1_role_title": "Lead Mobile App Developer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead Mobile App Developer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0099",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    },
+    {
+      "role_id": "EMP_FREE_T1_0100",
+      "source_tool1_role_title": "Lead QA Engineer",
+      "tool": "Employer Tool 4 — Candidate Evaluation & Interview Framework",
+      "candidate_evaluation": {
+        "evaluation_summary": "Evaluation framework for Lead QA Engineer",
+        "competency_scorecard": {
+          "technical_or_functional": 30,
+          "problem_solving": 20,
+          "communication": 15,
+          "ownership": 15,
+          "culture_team_fit": 10,
+          "availability_compensation_fit": 10
+        },
+        "structured_interview_questions": [
+          "Describe your most relevant work.",
+          "What problem did you solve recently?",
+          "How do you ensure quality?",
+          "Tell us about a difficult stakeholder situation.",
+          "Why this role?"
+        ],
+        "practical_task_framework": [
+          "basic role simulation",
+          "realistic scenario",
+          "quality review rubric"
+        ],
+        "red_flags": [
+          "cannot explain own work",
+          "contradictory answers",
+          "poor communication",
+          "misaligned expectations"
+        ],
+        "reference_check_prompts": [
+          "role reliability",
+          "quality consistency",
+          "team collaboration"
+        ],
+        "decision_rules": {
+          "strong_hire": "80+",
+          "hold": "65-79",
+          "reject": "below 65 or red flag"
+        },
+        "interviewer_notes_template": [
+          "strengths",
+          "risks",
+          "training needs",
+          "final recommendation"
+        ],
+        "tool1_mapping_lock": {
+          "matching_role_id": "EMP_FREE_T1_0100",
+          "loads_only_after_tool1_selection": true,
+          "do_not_load_for_unrelated_role_id": true
+        }
+      }
+    }
+  ]
+}

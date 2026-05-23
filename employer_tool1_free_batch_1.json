@@ -1,0 +1,6957 @@
+{
+  "dataset": "FREE_EMPLOYER_DATASET",
+  "tool": "Employer Tool 1 — Hiring Role Finder",
+  "batch": 1,
+  "batch_size": 100,
+  "schema_version": "employer_tool1_free_hiring_role_finder_v1",
+  "roles": [
+    {
+      "role_id": "EMP_FREE_T1_0001",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Software Engineer",
+        "Software Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0002",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Frontend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0003",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Backend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0004",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Full Stack Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0005",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Java Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0006",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Python Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0007",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "React Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0008",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Node.js Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0009",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Mobile App Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0010",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "QA Engineer",
+        "QA Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0011",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Automation Test Engineer",
+        "Automation Test Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0012",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "DevOps Engineer",
+        "DevOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0013",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Cloud Engineer",
+        "Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0014",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "AWS Cloud Engineer",
+        "AWS Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0015",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Azure Cloud Engineer",
+        "Azure Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0016",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Site Reliability Engineer",
+        "Site Reliability Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0017",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Application Support Engineer",
+        "Application Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0018",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "IT Support Engineer",
+        "IT Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0019",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Network Engineer",
+        "Network Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0020",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Database Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0021",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "ERP Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0022",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Salesforce Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0023",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "ServiceNow Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0024",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Technical Writer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0025",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Implementation Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0026",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Solutions Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0027",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "AI Application Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0028",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "MLOps Engineer",
+        "MLOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0029",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Data Engineer",
+        "Data Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0030",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "System Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0031",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Software Engineer",
+        "Junior Software Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0032",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Frontend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0033",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Backend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0034",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Full Stack Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0035",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Java Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0036",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Python Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0037",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior React Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0038",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Node.js Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0039",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Mobile App Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0040",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior QA Engineer",
+        "Junior QA Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0041",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Automation Test Engineer",
+        "Junior Automation Test Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0042",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior DevOps Engineer",
+        "Junior DevOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0043",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Cloud Engineer",
+        "Junior Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0044",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior AWS Cloud Engineer",
+        "Junior AWS Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0045",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Azure Cloud Engineer",
+        "Junior Azure Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0046",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Site Reliability Engineer",
+        "Junior Site Reliability Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0047",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Application Support Engineer",
+        "Junior Application Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0048",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior IT Support Engineer",
+        "Junior IT Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0049",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Network Engineer",
+        "Junior Network Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0050",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Database Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0051",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior ERP Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0052",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Salesforce Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0053",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior ServiceNow Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0054",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Technical Writer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0055",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Implementation Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0056",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Solutions Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0057",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior AI Application Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0058",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior MLOps Engineer",
+        "Junior MLOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0059",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior Data Engineer",
+        "Junior Data Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0060",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Junior System Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0061",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Software Engineer",
+        "Senior Software Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0062",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Frontend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0063",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Backend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0064",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Full Stack Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0065",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Java Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0066",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Python Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0067",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior React Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0068",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Node.js Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0069",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Mobile App Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0070",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior QA Engineer",
+        "Senior QA Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0071",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Automation Test Engineer",
+        "Senior Automation Test Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0072",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior DevOps Engineer",
+        "Senior DevOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0073",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Cloud Engineer",
+        "Senior Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0074",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior AWS Cloud Engineer",
+        "Senior AWS Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0075",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Azure Cloud Engineer",
+        "Senior Azure Cloud Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0076",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Site Reliability Engineer",
+        "Senior Site Reliability Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0077",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Application Support Engineer",
+        "Senior Application Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0078",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior IT Support Engineer",
+        "Senior IT Support Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0079",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Network Engineer",
+        "Senior Network Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0080",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Database Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0081",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior ERP Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0082",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Salesforce Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0083",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior ServiceNow Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0084",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Technical Writer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0085",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Implementation Consultant"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0086",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Solutions Architect"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0087",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior AI Application Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0088",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior MLOps Engineer",
+        "Senior MLOps Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0089",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior Data Engineer",
+        "Senior Data Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0090",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Senior System Administrator"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0091",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Software Engineer",
+        "Lead Software Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0092",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Frontend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0093",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Backend Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0094",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Full Stack Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0095",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Java Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0096",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Python Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0097",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead React Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0098",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Node.js Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0099",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead Mobile App Developer"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    },
+    {
+      "role_id": "EMP_FREE_T1_0100",
+      "industry": "Information Technology",
+      "department": "Engineering / IT",
+      "function": "Software, Cloud, IT Systems and Technical Delivery",
+      "work_type": "Technical role",
+      "job_family": "Software and IT Hiring",
+      "common_titles": [
+        "Lead QA Engineer",
+        "Lead QA Specialist"
+      ],
+      "education": [
+        "B.Tech/B.E",
+        "BCA/MCA",
+        "B.Sc Computer Science",
+        "Diploma with technical portfolio"
+      ],
+      "stream_degree": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering",
+        "Computer Applications"
+      ],
+      "subject_area": [
+        "Programming",
+        "Software Systems",
+        "Cloud/Infrastructure",
+        "Enterprise Applications"
+      ],
+      "specialization": [
+        "Software development",
+        "Cloud operations",
+        "QA/testing",
+        "IT support",
+        "Enterprise systems"
+      ],
+      "experience_level": [
+        "Intern",
+        "Fresher",
+        "Junior",
+        "Mid-level",
+        "Senior"
+      ],
+      "employment_type": [
+        "Full-time",
+        "Internship",
+        "Contract"
+      ],
+      "work_mode": [
+        "On-site",
+        "Hybrid",
+        "Remote possible"
+      ],
+      "hiring_goal": [
+        "Backfill open role",
+        "Scale team capacity",
+        "Improve function performance",
+        "Build specialist capability"
+      ],
+      "location": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "NCR",
+        "Chennai",
+        "Mumbai",
+        "Remote India"
+      ],
+      "mapping_note": "Show this hiring role only when employer filters match Engineering / IT, Software, Cloud, IT Systems and Technical Delivery, and Software development, Cloud operations, QA/testing. Do not show it for unrelated departments or stream filters."
+    }
+  ],
+  "validation": {
+    "valid_json": true,
+    "role_count": 100,
+    "required_fields_complete": true,
+    "filter_mapping_included": true,
+    "placeholder_values_used": false
+  }
+}
